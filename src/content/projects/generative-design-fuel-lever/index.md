@@ -16,32 +16,22 @@ coverAlt: Fusion 360 generative design setup showing preserve geometry, loads an
 writeupPending: false
 downloads: []
 featured: true
-order: 3
+order: 2
 ---
 
 ## The brief
 
-Redesign the lever on a fuel nozzle (the part you squeeze to open the valve) so it's light, strong enough, and can actually be made.
+Make a fuel nozzle lever lighter, strong enough, and actually manufacturable.
 
-## Setup
+## What I did
 
-1. Modelled the original lever in SolidWorks from the given sketches and dimensions, then brought it into Fusion 360.
-2. Marked the areas the software had to keep (pivot hole, grip, valve slots) and the areas it had to stay out of (clearance around the pivot and linkage). These overlapped at first and took a few tries to fix.
-3. Put a squeeze load on the handle, held it at the pivot, and set a target safety factor of 2.0.
-4. Tried three aluminium alloys: 7075 (strong for its weight), A356-T6 (for casting) and AlSi10Mg (for 3D printing metal).
+I modelled the lever in SolidWorks, then set up a generative design study in Fusion 360: what the software had to keep (pivot, grip, valve slots), where it couldn't go, the squeeze load, and a safety factor target of 2.0. I ran it in three aluminium alloys: 7075, A356-T6 for casting, and AlSi10Mg for metal 3D printing.
 
 ![Loads and constraints on the preserve geometry](./constraints.jpg)
 
-## Outcomes
+## Results
 
-Fusion 360 gave several designs. Two stood out:
-
-- **Outcome 2:** A356-T6, shaped to be cast.
-- **Outcome 3:** AlSi10Mg with no manufacturing limits, the kind of shape you'd 3D print.
-
-Both were well above the 2.0 safety factor in simulation, and Outcome 3 was slightly lighter with less stress and displacement. These are simulation results only. Neither lever was made or tested.
-
-![Outcome 2, cast A356-T6](./outcome-2.jpg)
+Two designs stood out: a cast A356-T6 version and a 3D-printed AlSi10Mg version. Both beat the safety target in simulation, and the printed one was slightly lighter with less stress. I recommended it, with the cast one as the better pick for mass production. Neither was built or tested.
 
 ![Outcome 3, AlSi10Mg](./outcome-3.jpg)
 
@@ -49,10 +39,4 @@ Both were well above the 2.0 safety factor in simulation, and Outcome 3 was slig
 Re-check the units, loads and reported mass (4.3–4.4 kg) and safety factors (336 / 625) in the original Fusion study before publishing exact numbers. They look unusually high for a fuel nozzle lever.
 -->
 
-## Recommendation
-
-I recommended Outcome 3 because it did slightly better in simulation. If the lever were going to be mass-produced by casting, Outcome 2 would make more sense.
-
-## What I learned
-
-Getting the setup right mattered more than the solve itself. How you plan to make the part also changes the shape you get, so material and process are part of the design. Both designs were way stronger than they needed to be, so next I'd double-check the load case and trade some of that extra strength for less weight.
+**Takeaway:** how you plan to make a part changes the shape you get. Material and process are design decisions.

@@ -10,8 +10,7 @@
           "note": "Mechanisms, chassis and mounts taken from sketches through CAD to prototypes.",
           "evidence": [
             "electric-powered-rover",
-            "floating-solar-tracker",
-            "bio-inspired-hopper"
+            "floating-solar-tracker"
           ]
         },
         {
@@ -50,27 +49,21 @@
         },
         {
           "name": "Thermodynamics",
-          "status": "demonstrated",
+          "status": "coursework",
           "note": "Vapour-compression refrigeration design.",
-          "evidence": [
-            "refrigeration-system-design"
-          ]
+          "evidence": []
         },
         {
           "name": "Fluid mechanics",
-          "status": "demonstrated",
+          "status": "coursework",
           "note": "Wind tunnel drag measurement.",
-          "evidence": [
-            "wind-tunnel-sphere-drag"
-          ]
+          "evidence": []
         },
         {
           "name": "Mechanical vibrations",
-          "status": "demonstrated",
+          "status": "coursework",
           "note": "Modelling and plotting system response in MATLAB.",
-          "evidence": [
-            "mechanical-vibration-analysis"
-          ]
+          "evidence": []
         },
         {
           "name": "Heat transfer",
@@ -99,8 +92,7 @@
             "natural-fibre-composite-ski",
             "floating-solar-tracker",
             "generative-design-fuel-lever",
-            "electric-powered-rover",
-            "bio-inspired-hopper"
+            "electric-powered-rover"
           ]
         },
         {
@@ -116,7 +108,6 @@
           "status": "demonstrated",
           "note": "2D drafting alongside SolidWorks models.",
           "evidence": [
-            "bio-inspired-hopper",
             "electric-powered-rover"
           ]
         },
@@ -125,25 +116,20 @@
           "status": "demonstrated",
           "note": "Vibration modelling, data processing and plotting.",
           "evidence": [
-            "natural-fibre-composite-ski",
-            "mechanical-vibration-analysis"
+            "natural-fibre-composite-ski"
           ]
         },
         {
           "name": "Coolselector",
-          "status": "demonstrated",
+          "status": "coursework",
           "note": "Refrigeration component selection.",
-          "evidence": [
-            "refrigeration-system-design"
-          ]
+          "evidence": []
         },
         {
           "name": "Intel Quartus",
-          "status": "demonstrated",
+          "status": "coursework",
           "note": "Verilog development for an FPGA.",
-          "evidence": [
-            "sequence-memory-game"
-          ]
+          "evidence": []
         },
         {
           "name": "Excel and Google Sheets",
@@ -178,7 +164,6 @@
           "status": "demonstrated",
           "note": "Prusa and Bambu printers in production; PLA prototype parts.",
           "evidence": [
-            "additive-manufacturing-operations",
             "floating-solar-tracker"
           ]
         },
@@ -225,8 +210,7 @@
           "status": "demonstrated",
           "note": "Sensor reading and servo and pump control.",
           "evidence": [
-            "floating-solar-tracker",
-            "smart-plant-watering-system"
+            "floating-solar-tracker"
           ]
         },
         {
@@ -234,8 +218,7 @@
           "status": "demonstrated",
           "note": "LDR voltage dividers and soil moisture sensing.",
           "evidence": [
-            "floating-solar-tracker",
-            "smart-plant-watering-system"
+            "floating-solar-tracker"
           ]
         },
         {
@@ -243,8 +226,7 @@
           "status": "demonstrated",
           "note": "Two-axis panel actuation; MG90S teardown.",
           "evidence": [
-            "floating-solar-tracker",
-            "servo-reverse-engineering"
+            "floating-solar-tracker"
           ]
         },
         {
@@ -257,11 +239,9 @@
         },
         {
           "name": "FPGA and Verilog",
-          "status": "demonstrated",
+          "status": "coursework",
           "note": "Combinational and sequential logic on a DE10-Lite.",
-          "evidence": [
-            "sequence-memory-game"
-          ]
+          "evidence": []
         }
       ]
     },
@@ -296,8 +276,7 @@
           "status": "demonstrated",
           "note": "Design reports, reflections and reverse-engineering analysis.",
           "evidence": [
-            "floating-solar-tracker",
-            "servo-reverse-engineering"
+            "floating-solar-tracker"
           ]
         },
         {

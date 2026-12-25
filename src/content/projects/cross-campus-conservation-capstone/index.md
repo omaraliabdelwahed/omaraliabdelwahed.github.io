@@ -19,24 +19,22 @@ teamContribution:
 writeupPending: false
 downloads: []
 featured: true
-order: 40
+order: 8
 ---
 
 ## The challenge
 
 > How might post-secondary education create deeper connections between students and the places, communities and ecosystems they are learning about, to develop the next generation of conservation leaders?
 
-Our team is working on Challenge D-2: Community, Stewardship and Conservation Leadership, with our project partner Headwaters.
+We're working with Headwaters on Challenge D-2: Community, Stewardship and Conservation Leadership.
 
 ## What we found
 
-We looked at why students don't get involved in conservation. The same reasons kept coming up: busy schedules, cost, not much outdoor experience, accessibility and safety, not knowing what's out there, and activities that feel unrelated to their studies. They all come back to one thing: conservation doesn't fit into students' everyday lives.
+Students skip conservation for lots of reasons: time, cost, safety, not knowing what's out there. They all come down to one thing: it doesn't fit into their everyday lives.
 
-## Ideas we're working on
+## What we're building
 
-1. **Conservation on campus.** Easy ways to reach students where they already are, like pop-up tables in Central Square, activities, surveys, small prizes and social media.
-2. **A York chapter of the Headwaters Wilderness Program.** A student-run club with community gardens, nature photography and outdoor learning, and chances for students to lead.
+- Pop-up conservation activities on campus, where students already are.
+- A student-run York chapter of the Headwaters Wilderness Program.
 
-## Why it's here
-
-Not every engineering problem is a machine. This project is about defining a messy problem, finding the root cause, and designing for real people, which is the same process I use on technical work. It supports UN SDG 13 (Climate Action) and SDG 15 (Life on Land). It's still in progress, and I'll add results as we go.
+Not every engineering problem is a machine. This one is about finding the real root cause and designing for people. Still in progress.

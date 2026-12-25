@@ -15,6 +15,7 @@ cover: ./teardown.jpg
 coverAlt: MG90S servo with labelled wires, transparent gear housing, motor casing and output shaft
 writeupPending: false
 downloads: []
+hidden: true
 featured: false
 order: 5
 ---

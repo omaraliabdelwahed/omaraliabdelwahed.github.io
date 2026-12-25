@@ -10,8 +10,8 @@ import { url } from '../lib/url';
 
 const all = (await getCollection('projects')).filter((p) => !p.data.hidden);
 const byOrder = (a: any, b: any) => a.data.order - b.data.order;
-// Featured order follows Omar's ranking
-const featuredOrder = ['natural-fibre-composite-ski', 'electric-powered-rover', 'floating-solar-tracker', 'generative-design-fuel-lever', 'laser-cutting-layout-optimization', 'cross-campus-conservation-capstone'];
+// Featured projects, oldest to newest
+const featuredOrder = ['electric-powered-rover', 'generative-design-fuel-lever', 'floating-solar-tracker', 'laser-cutting-layout-optimization', 'natural-fibre-composite-ski', 'cross-campus-conservation-capstone'];
 const featured = featuredOrder.map((id) => all.find((p) => p.id === id)).filter(Boolean) as typeof all;
 
 const specs = [
@@ -30,9 +30,8 @@ const specs = [
         <h1>{site.name}</h1>
         <p class="subtitle">{site.subtitle}</p>
         <p class="lede">
-          I'm a mechanical engineering student at York University. I like taking an idea from CAD to
-          something real: building it, testing it, and fixing what breaks. Below is what I've worked on
-          in school and on the job.
+          Fourth-year mechanical engineering student at York University. I like taking an idea from CAD
+          to something real, then testing it and fixing what breaks.
         </p>
         <div class="cta">
           <a class="btn btn-primary" href={url('/projects/')}>View projects <span class="arrow" aria-hidden="true">→</span></a>
@@ -47,7 +46,7 @@ const specs = [
         <a class="shot shot-side" href={url('/projects/floating-solar-tracker/')}>
           <Image src={heroImg2} alt="CAD assembly of the floating solar panel" widths={[300, 600]} sizes="240px" loading="eager" />
         </a>
-        <a class="stat-card" href={url('/projects/#manufacturing')}>
+        <a class="stat-card" href={url('/projects/')}>
           <span class="sv">1,200+</span>
           <span class="sk">education kits made by my co-op team</span>
         </a>

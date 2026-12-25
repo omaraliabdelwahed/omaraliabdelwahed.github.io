@@ -18,26 +18,19 @@ highlight: "~40 → ~60 kits a day"
 writeupPending: false
 downloads: []
 featured: false
-order: 12
+order: 6
 ---
 
 ## Overview
 
-We supplied about 5 camp locations, each with its own deadlines. Most days at least one project was stuck waiting on a file or material. I got good at keeping things moving anyway. Over the term our team's best day went from ~40 to ~60 finished kits.
+We supplied about 5 camps, each with its own deadlines, and most days something was stuck waiting on a file or material. My job was to keep things moving anyway. Over the summer, our team's best day went from ~40 to ~60 finished kits.
 
-## Planning the day
+## Missing file
 
-Every morning the team went over the queue, deadlines, site requests, shortages and shipments. I picked what to work on based on deadlines, what materials we actually had, which machines were free, how long each job would take (some prints ran 5–16 hours), and what each site needed.
+When a project showed up without its design file, I flagged it, then kept going on everything that didn't need it: packing sheets, gathering materials, packing finished parts. If that ran out, I moved to another project and came back later.
 
-## When a design file was missing
+## Running low
 
-A project came up without its laser or 3D printing file. Instead of waiting, I told my supervisor, kept working on the packing sheet, gathered the materials we had, and packed the parts that were already done. If there was nothing left to do, I moved to another project and came back once the file showed up. One missing file didn't stop the rest of the queue.
+When materials ran low, I sent the resource manager exact requests. Not "batteries" but "AA batteries, this many, for this project, by this date." The right thing got ordered, and we caught shortages well before shipping day.
 
-## When material ran low
-
-When I saw we were running low on something, I checked the project specs and sent the resource manager a specific request: the exact item and type, how many, which project, when we needed it, and how urgent it was. So not just "batteries" but "AA batteries, this many, for this project, by this date." That way the right thing got ordered. In the meantime I kept making the parts that didn't need it. We found shortages well before shipping day instead of the day before.
-
-## What I took from it
-
-- Don't just wait while a machine runs. I'd pack, prep files or check inventory.
-- Asking a clear question early doesn't slow you down. It usually stops a bigger mistake.
+**Takeaway:** don't stand around while a machine runs. There's always something to pack, prep or check.

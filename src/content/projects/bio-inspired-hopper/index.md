@@ -14,6 +14,7 @@ teamContribution: []
 highlight: "Kangaroo-inspired jumper"
 writeupPending: false
 downloads: []
+hidden: true
 featured: false
 order: 4
 ---

@@ -16,6 +16,7 @@ myContribution:
 highlight: "~11 printers, 5–16 h prints"
 writeupPending: false
 downloads: []
+hidden: true
 featured: false
 order: 13
 ---

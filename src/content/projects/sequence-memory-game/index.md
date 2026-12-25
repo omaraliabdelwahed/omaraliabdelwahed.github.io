@@ -12,6 +12,7 @@ team: ""
 highlight: "Verilog on an FPGA"
 writeupPending: false
 downloads: []
+hidden: true
 featured: false
 order: 22
 ---

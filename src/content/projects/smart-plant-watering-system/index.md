@@ -14,6 +14,7 @@ teamContribution: []
 highlight: "Arduino + sensors"
 writeupPending: false
 downloads: []
+hidden: true
 featured: false
 order: 21
 ---

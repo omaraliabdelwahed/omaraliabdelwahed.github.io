@@ -19,34 +19,23 @@ highlight: "More parts per sheet"
 writeupPending: false
 downloads: []
 featured: true
-order: 10
+order: 4
 ---
 
 ## Overview
 
-At my co-op, our team made over 1,200 education kits, and a lot of them had laser-cut plywood and cardboard parts. I noticed the sheet layouts we were using left a lot of empty space between parts. I fixed the dimensions, moved the parts closer together, and got more parts out of every laser run. My production manager recognized the change.
+Our team made over 1,200 education kits, a lot of them with laser-cut parts. The sheet layouts we used left a lot of empty space, so I fixed the part sizes and packed them tighter. More parts per run, less wasted plywood, and more free laser time. My manager noticed.
 
-## The problem
+## Why it mattered
 
-We had 2 laser cutters supplying kits to about 5 camp locations. The layouts worked, but they weren't efficient. Parts were spaced too far apart and some weren't sized right for the sheet. So we were wasting material, doing extra runs, and tying up the lasers that everything else was waiting on.
+We had 2 laser cutters supplying about 5 camps, and every other job waited on them. Wasted space meant extra runs, extra material, and a longer queue.
 
 ## What I did
 
-1. Checked that each part was the right size for the material and sheet.
-2. Closed up the gaps between parts.
-3. Added more parts to each sheet.
-4. Ran my usual checks before cutting: material, thickness, origin, and cut and engrave settings.
-
-## Result
-
-- More parts from each sheet.
-- Less plywood and cardboard thrown out.
-- Fewer runs for the same output, which freed up laser time.
+I checked each part's size, closed the gaps, added more parts to each sheet, and ran my usual pre-cut checks before every run.
 
 <!-- TO ADD (this note is not shown on the website):
 If you remember any before/after numbers (for example parts per sheet before and after, or sheets saved per batch), add them here. Only add numbers you actually observed. A before/after screenshot of a layout would make this page much stronger.
 -->
 
-## What I took from it
-
-This was the first time on the job that I improved a process instead of just following it. Just because a file works doesn't mean it can't be better. It also tied back to what I learned in my Macro and Micro Manufacturing course about using material efficiently.
+**Takeaway:** a file that works isn't always a file that's efficient. It's worth questioning what you're handed.
