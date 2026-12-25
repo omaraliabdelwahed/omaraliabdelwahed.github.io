@@ -1,6 +1,6 @@
 ---
 title: Fuel Nozzle Lever Optimization
-summary: Modelled a fuel nozzle lever in SolidWorks, then used Fusion 360 generative design to explore lighter, manufacturable versions in three aluminium alloys.
+summary: Modelled a fuel nozzle lever in SolidWorks, then used Fusion 360 generative design to find lighter versions in three aluminium alloys.
 type: university
 group: mech-design
 status: Completed
@@ -16,32 +16,22 @@ coverAlt: Fusion 360 generative design setup showing preserve geometry, loads an
 writeupPending: false
 downloads: []
 featured: true
-order: 3
+order: 2
 ---
 
 ## The brief
 
-Redesign the lever on a fuel nozzle, the part that opens the valve when you squeeze it, so it is **lightweight**, **strong enough**, and **manufacturable**.
+Make a fuel nozzle lever lighter, strong enough, and actually manufacturable.
 
-## Setup
+## What I did
 
-1. Modelled the starting lever in **SolidWorks** from the provided sketches and dimensions, then brought it into **Fusion 360**.
-2. Defined **preserve geometry** (pivot hole, grip, valve-linkage slots) and **obstacle geometry** (clearance around the pivot and linkage). Fixing an overlap between the two took a few tries.
-3. Applied a squeeze load at the handle with the reaction at the pivot, and a **safety factor target of 2.0**.
-4. Compared three aluminium alloys: **7075** (strength-to-weight), **A356-T6** (casting) and **AlSi10Mg** (additive manufacturing).
+I modelled the lever in SolidWorks, then set up a generative design study in Fusion 360: what the software had to keep (pivot, grip, valve slots), where it couldn't go, the squeeze load, and a safety factor target of 2.0. I ran it in three aluminium alloys: 7075, A356-T6 for casting, and AlSi10Mg for metal 3D printing.
 
 ![Loads and constraints on the preserve geometry](./constraints.jpg)
 
-## Outcomes
+## Results
 
-Fusion 360 produced several designs. Two stood out:
-
-- **Outcome 2:** A356-T6 aluminium, shaped for **casting**.
-- **Outcome 3:** AlSi10Mg aluminium, generated with **unrestricted** manufacturing constraints, the kind of shape suited to additive manufacturing.
-
-In simulation, both stayed far above the 2.0 safety factor target, and Outcome 3 had slightly lower mass, stress and displacement than Outcome 2. These are simulated results only. Neither lever was manufactured or physically tested.
-
-![Outcome 2, cast A356-T6](./outcome-2.jpg)
+Two designs stood out: a cast A356-T6 version and a 3D-printed AlSi10Mg version. Both beat the safety target in simulation, and the printed one was slightly lighter with less stress. I recommended it, with the cast one as the better pick for mass production. Neither was built or tested.
 
 ![Outcome 3, AlSi10Mg](./outcome-3.jpg)
 
@@ -49,12 +39,4 @@ In simulation, both stayed far above the 2.0 safety factor target, and Outcome 3
 Re-check the units, loads and reported mass (4.3–4.4 kg) and safety factors (336 / 625) in the original Fusion study before publishing exact numbers. They look unusually high for a fuel nozzle lever.
 -->
 
-## Recommendation
-
-I recommended **Outcome 3** for its slightly lower mass, stress and displacement in simulation. **Outcome 2** is the better fit if the lever will be mass-produced by casting.
-
-## What I learned
-
-- Setting up preserve and obstacle geometry carefully matters more than the solve itself.
-- The process you plan to use changes the shape you get, so material and process are design decisions.
-- Both outcomes were far stronger than needed in simulation. A next step would be to re-check the load case and run a tighter study that trades some of that margin for less mass.
+**Takeaway:** how you plan to make a part changes the shape you get. Material and process are design decisions.

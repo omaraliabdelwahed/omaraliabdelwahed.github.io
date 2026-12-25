@@ -7,29 +7,28 @@ import ProjectCard from '../../components/ProjectCard.astro';
 const all = (await getCollection('projects')).filter((p) => !p.data.hidden && p.data.group !== 'planned');
 const byOrder = (a: any, b: any) => a.data.order - b.data.order;
 const SECTIONS = [
-  { id: 'mech-design', title: 'Mechanical design', note: '', groups: ['mech-design'] },
-  { id: 'mechatronics', title: 'Mechatronics', note: '', groups: ['mechatronics'] },
-  { id: 'manufacturing', title: 'Manufacturing', note: 'From my co-op at The STEAM Project, summer 2026. Numbers marked ~ are approximate.', groups: ['manufacturing'] },
-  { id: 'more', title: 'More university projects', note: '', groups: ['capstone', 'thermal-fluid', 'computational'] },
+  { id: 'all', title: '', note: '', groups: ['mech-design', 'mechatronics', 'manufacturing', 'capstone', 'thermal-fluid', 'computational'] },
 ];
 const groups = SECTIONS
-  .map((g) => ({ ...g, items: all.filter((p) => g.groups.includes(p.data.group)).sort((a, b) => g.groups.indexOf(a.data.group) - g.groups.indexOf(b.data.group) || byOrder(a, b)) }))
+  .map((g) => ({ ...g, items: all.filter((p) => g.groups.includes(p.data.group)).sort(byOrder) }))
   .filter((g) => g.items.length > 0);
 ---
 <Base title="Engineering Projects" description="Engineering projects by Omar Abdelwahed: manufacturing case studies from a co-op term and university design projects.">
   <PageHeader
     num="02" label="Projects"
     title="Engineering projects"
-    lede="University projects and my co-op work, grouped by type."
+    lede="My best work from school and co-op, from my first project to my latest."
   />
 
   {groups.map((g) => (
     <section class="group" id={g.id}>
       <div class="container">
-        <div class="group-head">
-          <h2>{g.title}</h2>
-          {g.note && <p class="muted">{g.note}</p>}
-        </div>
+        {g.title && (
+          <div class="group-head">
+            <h2>{g.title}</h2>
+            {g.note && <p class="muted">{g.note}</p>}
+          </div>
+        )}
         <div class="cards">
           {g.items.map((p, i) => <ProjectCard project={p} index={i} />)}
         </div>

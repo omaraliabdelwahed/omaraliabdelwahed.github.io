@@ -3,13 +3,10 @@ import { getCollection, render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import { url, slugifyCategory } from '../../lib/url';
-import { GROUPS } from '../../content.config';
 
 export async function getStaticPaths() {
-  const keys = Object.keys(GROUPS);
-  const all = ((await getCollection('projects')).filter((p) => !p.data.hidden)).sort((a, b) =>
-    a.data.group === b.data.group ? a.data.order - b.data.order : keys.indexOf(a.data.group) - keys.indexOf(b.data.group)
-  );
+  // Same order as the projects page: oldest to newest
+  const all = ((await getCollection('projects')).filter((p) => !p.data.hidden)).sort((a, b) => a.data.order - b.data.order);
   return all.map((project, i) => ({
     params: { slug: project.id },
     props: { project, prev: all[i - 1] ?? null, next: all[i + 1] ?? null },
